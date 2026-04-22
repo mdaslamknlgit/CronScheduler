@@ -1,0 +1,176 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CronScheduler/1.0.0": {
+        "dependencies": {
+          "Telerik.UI.for.Blazor": "5.0.0"
+        },
+        "runtime": {
+          "CronScheduler.dll": {}
+        }
+      },
+      "Telerik.DataSource/3.0.0": {
+        "runtime": {
+          "lib/net6.0/Telerik.DataSource.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.0.0"
+          }
+        }
+      },
+      "Telerik.Documents.SpreadsheetStreaming/2023.3.1106": {
+        "dependencies": {
+          "Telerik.Zip": "2023.3.1106"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Documents.SpreadsheetStreaming.dll": {
+            "assemblyVersion": "2023.3.1106.20",
+            "fileVersion": "2023.3.1106.20"
+          }
+        }
+      },
+      "Telerik.FontIcons/2.0.0": {
+        "runtime": {
+          "lib/netstandard1.1/Telerik.FontIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Telerik.Pivot.Core/0.1.0": {
+        "runtime": {
+          "lib/netstandard2.1/Telerik.Pivot.Core.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      },
+      "Telerik.Pivot.DataProviders.Xmla/0.1.0": {
+        "dependencies": {
+          "Telerik.Pivot.Core": "0.1.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/Telerik.Pivot.DataProviders.Xmla.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      },
+      "Telerik.Recurrence/0.2.1": {
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Recurrence.dll": {
+            "assemblyVersion": "0.2.1.0",
+            "fileVersion": "0.2.1.0"
+          }
+        }
+      },
+      "Telerik.SvgIcons/2.0.0": {
+        "runtime": {
+          "lib/netstandard1.1/Telerik.SvgIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Telerik.UI.for.Blazor/5.0.0": {
+        "dependencies": {
+          "Telerik.DataSource": "3.0.0",
+          "Telerik.Documents.SpreadsheetStreaming": "2023.3.1106",
+          "Telerik.FontIcons": "2.0.0",
+          "Telerik.Pivot.Core": "0.1.0",
+          "Telerik.Pivot.DataProviders.Xmla": "0.1.0",
+          "Telerik.Recurrence": "0.2.1",
+          "Telerik.SvgIcons": "2.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/Telerik.Blazor.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.0"
+          }
+        }
+      },
+      "Telerik.Zip/2023.3.1106": {
+        "runtime": {
+          "lib/netstandard2.0/Telerik.Zip.dll": {
+            "assemblyVersion": "2023.3.1106.20",
+            "fileVersion": "2023.3.1106.20"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CronScheduler/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Telerik.DataSource/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2saM3zGGR4R8DrHjt82qHb232BquisBmtodZ7Zaq4YKrzqfE61U+YGWNTPhuJUwjk6TUWwGmE24lh/Q9KUx1Dw==",
+      "path": "telerik.datasource/3.0.0",
+      "hashPath": "telerik.datasource.3.0.0.nupkg.sha512"
+    },
+    "Telerik.Documents.SpreadsheetStreaming/2023.3.1106": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3iW8XTz6qVMloMwWlZLQjkINiGXxiF9JSVfReM53TrN2Y0h0520WnyqGEemZ+205Zpi37HPRfgUgPqKfTipSaQ==",
+      "path": "telerik.documents.spreadsheetstreaming/2023.3.1106",
+      "hashPath": "telerik.documents.spreadsheetstreaming.2023.3.1106.nupkg.sha512"
+    },
+    "Telerik.FontIcons/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QWCuRSUm9KoWx8fSDm7yPycKMykCGw8oxiEaU8TE2pv4jPbwGbJQkx0tjDSff8eK5HHLqj3CN4KO+XtwMAzIaA==",
+      "path": "telerik.fonticons/2.0.0",
+      "hashPath": "telerik.fonticons.2.0.0.nupkg.sha512"
+    },
+    "Telerik.Pivot.Core/0.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PpoI+uNoom3taMI6QY6rlA1JzcFvn2aZx1qjmPE+ogoZ3fk5Hn5z/KQ7eLmtGe1Z5O2coVmQskSKaXxPLcRBKQ==",
+      "path": "telerik.pivot.core/0.1.0",
+      "hashPath": "telerik.pivot.core.0.1.0.nupkg.sha512"
+    },
+    "Telerik.Pivot.DataProviders.Xmla/0.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FkJvdsQoxKeiTD/soU23RKA1bUG7dwriF3SCRmgXxhia8kzICHtiy+9z0NKxe+Vrdaywrq1GVF+WYf8uh5yTcw==",
+      "path": "telerik.pivot.dataproviders.xmla/0.1.0",
+      "hashPath": "telerik.pivot.dataproviders.xmla.0.1.0.nupkg.sha512"
+    },
+    "Telerik.Recurrence/0.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6cf6gV+ix8daukfW9YEewXm1E+eUCKMVkBS64PdkE8gIr4qcPv1Lar1JUTqvorrz7R/y9wAtsUyZ00LsSAg3pA==",
+      "path": "telerik.recurrence/0.2.1",
+      "hashPath": "telerik.recurrence.0.2.1.nupkg.sha512"
+    },
+    "Telerik.SvgIcons/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+2FuG+cDhlb7axf6CU95TDcL5YszbtgGZ3QesPRCyDYTWoQ8rh+ygP5v1Pr6QcOBXAWl0eVSAtlA4hu30ov1DQ==",
+      "path": "telerik.svgicons/2.0.0",
+      "hashPath": "telerik.svgicons.2.0.0.nupkg.sha512"
+    },
+    "Telerik.UI.for.Blazor/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Lk3mW0aJ9/hMxEQPSyrN6PA1MBpGPNvTDhttcCmiBXmKnsZQgWB4RztFFyL9IC7s3BD3oCH5LAh6yvhJu6T0jA==",
+      "path": "telerik.ui.for.blazor/5.0.0",
+      "hashPath": "telerik.ui.for.blazor.5.0.0.nupkg.sha512"
+    },
+    "Telerik.Zip/2023.3.1106": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tXOWHD/ncQIGBSeFG0c5+IGS4OxWKBq64OKFfcB9051KBuFtU1RdDyzDqiXPqJJw5z7APM/vmOeFgcvdssnB2Q==",
+      "path": "telerik.zip/2023.3.1106",
+      "hashPath": "telerik.zip.2023.3.1106.nupkg.sha512"
+    }
+  }
+}

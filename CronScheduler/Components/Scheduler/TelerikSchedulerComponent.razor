@@ -1,0 +1,58 @@
+﻿@using Telerik.Blazor.Components
+
+<TelerikScheduler Data="@Appointments"
+                  @bind-Date="@CurrentDate"
+                  Height="600px"
+                  OnCreate="@OnCreate"
+                  OnUpdate="@OnUpdate"
+                  OnDelete="@OnDelete">
+
+    <SchedulerViews>
+        <SchedulerDayView />
+        <SchedulerWeekView />
+        <SchedulerMonthView />
+    </SchedulerViews>
+
+</TelerikScheduler>
+
+@code {
+    private DateTime CurrentDate { get; set; } = DateTime.Now;
+
+    private List<SchedulerItem> Appointments { get; set; } = new();
+
+    private void OnCreate(SchedulerCreateEventArgs args)
+    {
+        var item = (SchedulerItem)args.Item;
+        Appointments.Add(item);
+    }
+
+    private void OnUpdate(SchedulerUpdateEventArgs args)
+    {
+        var item = (SchedulerItem)args.Item;
+
+        var existing = Appointments.First(x => x.Id == item.Id);
+
+        existing.Title = item.Title;
+        existing.Start = item.Start;
+        existing.End = item.End;
+        existing.RecurrenceRule = item.RecurrenceRule;
+    }
+
+    private void OnDelete(SchedulerDeleteEventArgs args)
+    {
+        var item = (SchedulerItem)args.Item;
+
+        Appointments.Remove(item);
+    }
+
+    public class SchedulerItem
+    {
+        public int Id { get; set; }
+        public string Title { get; set; } = "";
+
+        public DateTime Start { get; set; }
+        public DateTime End { get; set; }
+
+        public string? RecurrenceRule { get; set; }
+    }
+}
